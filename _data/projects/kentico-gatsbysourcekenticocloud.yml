@@ -1,7 +1,7 @@
 ---
 name: gatsby-source-kentico-cloud
 desc: Gatsby source plugin for Kentico Cloud.
-site: https://github.com/Kentico/gatsby-source-kentico-cloud
+site: https://github.com/Kentico/gatsby-source-kontent
 tags:
 - javascript
 - kentico
@@ -15,7 +15,7 @@ tags:
 - caas
 upforgrabs:
   name: up-for-grabs
-  link: https://github.com/Kentico/gatsby-source-kentico-cloud/labels/up-for-grabs
+  link: https://github.com/Kentico/gatsby-source-kontent/labels/up-for-grabs
 stats:
-  issue-count: 7
-  last-updated: '2019-09-27T11:44:17Z'
+  issue-count: 8
+  last-updated: '2019-11-19T09:16:19Z'

@@ -1,7 +1,13 @@
+<<<<<<< HEAD
 name: Docker-Kubernetes
 desc: >-
   Learn about Docker for containerization and Kubernetes for orchestration.
 
+=======
+---
+name: Docker-Kubernetes
+desc: Learn about Docker for containerization and Kubernetes for orchestration.
+>>>>>>> upstream/gh-pages
 site: https://github.com/NishkarshRaj/Docker-Kubernetes
 tags:
 - docker
@@ -13,3 +19,9 @@ tags:
 upforgrabs:
   name: Up-for-Grabs
   link: https://github.com/NishkarshRaj/Docker-Kubernetes/labels/Up-for-Grabs
+<<<<<<< HEAD
+=======
+stats:
+  issue-count: 5
+  last-updated: '2019-10-15T02:01:44Z'
+>>>>>>> upstream/gh-pages

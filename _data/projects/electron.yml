@@ -1,0 +1,21 @@
+---
+name: electron
+desc: >-
+  The Electron framework lets you write cross-platform desktop applications using JavaScript, HTML and
+  CSS.
+site: https://github.com/electron/electron
+tags:
+- electron
+- javascript
+- c-plus-plus
+- html
+- css
+- chrome
+- node.js
+- v8
+upforgrabs:
+  name: good first issue
+  link: https://github.com/electron/electron/labels/good%20first%20issue
+stats:
+  issue-count: 10
+  last-updated: '2019-11-04T16:47:06Z'

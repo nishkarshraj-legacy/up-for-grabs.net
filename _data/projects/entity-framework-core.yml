@@ -9,12 +9,12 @@ tags:
 - ef
 - database
 - data
-- o/rm
+- object-relational-mapper
 - ado.net
-- entityframework
+- entity-framework
 upforgrabs:
   name: good first issue
   link: https://github.com/aspnet/EntityFrameworkCore/labels/good%20first%20issue
 stats:
   issue-count: 77
-  last-updated: '2019-10-05T05:20:22Z'
+  last-updated: '2019-11-18T23:56:35Z'

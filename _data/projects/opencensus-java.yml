@@ -26,5 +26,5 @@ upforgrabs:
   name: up-for-grabs
   link: https://github.com/census-instrumentation/opencensus-java/labels/up-for-grabs
 stats:
-  issue-count: 7
-  last-updated: '2019-10-04T17:29:01Z'
+  issue-count: 6
+  last-updated: '2019-10-18T06:43:03Z'

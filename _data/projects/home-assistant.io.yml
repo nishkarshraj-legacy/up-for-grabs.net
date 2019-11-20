@@ -1,0 +1,16 @@
+---
+name: home-assistant.io
+desc: A Home Assistant User documentation
+site: https://github.com/home-assistant/home-assistant.io
+tags:
+- documentation
+- jekyll
+- home-assistant
+- hass
+- hassio
+upforgrabs:
+  name: Help wanted
+  link: https://github.com/home-assistant/home-assistant.io/labels/Help%20wanted
+stats:
+  issue-count: 12
+  last-updated: '2019-11-17T13:41:26Z'

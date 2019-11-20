@@ -1,14 +1,14 @@
 on:
   schedule:
-  - cron: 0 18 * * 0
-name: Project Cleanup
+  - cron: 0 14 * * *
+name: Update project stats
 jobs:
   cleanupArchivedProjects:
-    name: Cleanup archived projects
+    name: Update project stats
     runs-on: ubuntu-latest
     steps:
     - uses: actions/checkout@master
-    - name: Cleanup archived projects
-      uses: ./.github/actions/cleanup-archived-projects
+    - uses: ./.github/actions/update-stats
       env:
         GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        APPLY_CHANGES: 1
